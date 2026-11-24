@@ -1,0 +1,8 @@
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\aggregate\AccessAggregatorTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\aggregate\DeviceAggregatorTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\aggregate\SensorAggregatorTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\aggregate\StatsTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\classify\AccessRecordMatcherTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\classify\DeviceEventMatcherTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\classify\SensorReadingMatcherTest.java
+C:\Users\joshd\EventStreamAnalyzer\src\test\java\eventstream\parse\KeyValueLineParserTest.java

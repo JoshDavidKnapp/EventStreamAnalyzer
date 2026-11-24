@@ -1,0 +1,17 @@
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\aggregate\AccessAggregator.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\aggregate\Aggregator.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\aggregate\DeviceAggregator.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\aggregate\SensorAggregator.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\aggregate\Stats.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\classify\AccessRecordMatcher.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\classify\DeviceEventMatcher.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\classify\RecordMatcher.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\classify\SensorReadingMatcher.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\EventStreamAnalyzer.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\model\AccessRecord.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\model\AccessResult.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\model\DeviceEvent.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\model\SensorReading.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\model\Severity.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\parse\KeyValueLineParser.java
+C:\Users\joshd\EventStreamAnalyzer\src\main\java\eventstream\parse\LineParser.java

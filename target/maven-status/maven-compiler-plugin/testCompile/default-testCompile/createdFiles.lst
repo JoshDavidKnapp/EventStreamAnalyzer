@@ -1,0 +1,8 @@
+eventstream\aggregate\AccessAggregatorTest.class
+eventstream\classify\DeviceEventMatcherTest.class
+eventstream\classify\SensorReadingMatcherTest.class
+eventstream\aggregate\SensorAggregatorTest.class
+eventstream\classify\AccessRecordMatcherTest.class
+eventstream\aggregate\DeviceAggregatorTest.class
+eventstream\aggregate\StatsTest.class
+eventstream\parse\KeyValueLineParserTest.class
