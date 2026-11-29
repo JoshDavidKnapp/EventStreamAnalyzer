@@ -1,8 +1,12 @@
 eventstream\aggregate\AccessAggregatorTest.class
+eventstream\output\JsonOutputWriterTest.class
 eventstream\classify\DeviceEventMatcherTest.class
 eventstream\classify\SensorReadingMatcherTest.class
 eventstream\aggregate\SensorAggregatorTest.class
 eventstream\classify\AccessRecordMatcherTest.class
+eventstream\CommandLineOptionsTest.class
 eventstream\aggregate\DeviceAggregatorTest.class
+eventstream\EventStreamAnalyzerTest.class
 eventstream\aggregate\StatsTest.class
+eventstream\EventStreamPipelineTest.class
 eventstream\parse\KeyValueLineParserTest.class

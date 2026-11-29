@@ -8,10 +8,16 @@ eventstream\aggregate\AccessAggregator.class
 eventstream\model\SensorReading.class
 eventstream\classify\RecordMatcher.class
 eventstream\aggregate\DeviceAggregator.class
+eventstream\output\OutputWriter.class
 eventstream\parse\KeyValueLineParser.class
 eventstream\parse\LineParser.class
+eventstream\CommandLineOptions.class
 eventstream\model\DeviceEvent.class
 eventstream\aggregate\Stats.class
+eventstream\output\JsonOutputWriter.class
+eventstream\AnalyzerFactory.class
+eventstream\RecordCategory.class
+eventstream\EventStreamPipeline.class
 eventstream\EventStreamAnalyzer.class
 eventstream\model\AccessResult.class
 eventstream\model\Severity.class
